@@ -5,7 +5,6 @@
 
 The rapid development of Artificial Intelligence is transforming the computer science industry. Traditional technical skills are evolving, new specializations are emerging, and employers are increasingly looking for professionals who can combine technical expertise with analytical thinking, creativity, adaptability, and AI literacy.
 
-According to the World Economic Forum's Future of Jobs reports, AI and Big Data, Networks and Cybersecurity, and Technological Literacy are among the most important technology-related skills expected to grow in demand.
 
 This document examines the essential skills required for seven major careers in Computer Science and Software Engineering between 2027 and 2031.
 
