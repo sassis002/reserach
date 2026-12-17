@@ -136,3 +136,25 @@ The velocity and friction of workplace evolution vary widely across economic reg
 - **Low-Vulnerability Sectors:** Personal Care, Direct Healthcare, and Primary Agriculture report the lowest operational susceptibility to total digital automation.
 
 ---
+
+## 9. Strategic Conclusions & Implications for Computer Engineers
+
+A rigorous review of the *Future of Jobs Report 2027* offers clear, non-negotiable guidelines for computer engineering graduates and practitioners:
+
+1. **Syntax Programming Is No Longer a Moat:** The projected contractions of Basic Web Developers (-22%) and Junior Testers (-16%) demonstrate that rudimentary syntax execution, simple CRUD applications, and standard boilerplates are completely absorbed by frontier AI code generation.
+2. **Elevated Status of Security and Infrastructure Automation:** Security Management (+44%) and Process Automation (+43%) dominate percentage-based demand. Engineers must pivot toward DevSecOps, zero-trust architectures, infrastructure-as-code, and resilient distributed systems.
+3. **Task-Level Reconfiguration Over Binary Role Elimination:** Even within generative environments, the demand shifts toward system architects, distributed data pipeline engineers, and model deployment specialists. Human agency shifts from typing syntax to validating, testing, and steering autonomous software agents.
+4. **Primacy of Cross-Disciplinary Integration:** The most sustainable technical careers will sit at the intersection of core computer engineering and specialized domains—such as computational biology, algorithmic finance, cyber-physical robotics, and green energy telemetry.
+
+---
+
+## 10. Data Methodology & Source Notes
+
+- **Primary Source:** World Economic Forum (WEF) – *The Future of Jobs Report 2027*
+- **Publication Date:** December 2026 / Analytical Outlook Horizon: 2027–2032
+- **Survey Methodology:** Empirical surveying of 1,000+ multinational and enterprise employers across 55 global economies, directly representing 24+ million employees and statistically modeled across 1.48 billion workers globally.
+- **Supplemental Benchmarks:** International Labour Organization (ILO) global labor estimates and McKinsey Global Institute (MGI) workforce automation models.
+
+---
+*Prepared by: Amirhossein Asheghi*  
+*Date: December 17, 2026*
