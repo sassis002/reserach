@@ -67,3 +67,41 @@ The occupations undergoing the steepest percentage contraction are concentrated 
 The targeted contraction of **Basic Web Developers (-22%)** and **Junior Software Testers (-16%)** serves as a vital structural signal: low-complexity, repetitive coding and routine test execution are rapidly commoditizing under generative intelligence tools.
 
 ---
+
+## 4. Roles with the Largest Net Absolute Growth (Volume)
+
+Differentiating between *percentage velocity* and *absolute volume* is essential for realistic market evaluation. While percentage rates highlight technological frontiers, absolute volume reflects systemic labor absorption across macro economies.
+
+| Rank | Job Role | Net New Jobs Added | Core Macro Driver |
+| :---: | :--- | :---: | :--- |
+| 1 | Agricultural & Farming Laborers | +12 Million | Global food security & sustainable farming transitions |
+| 2 | Construction & Civil Workers | +10 Million | Green infrastructure modernization & urban renewal |
+| 3 | Nursing & Personal Care Workers | +8 Million | Demographic aging & systemic healthcare expansion |
+| 4 | Software Engineers & Developers | +7 Million | Deep pervasive digitalization across non-tech industries |
+| 5 | Data Engineers & AI Specialists | +6 Million | Production deployment of operational data pipelines |
+| 6 | Logistics & Heavy Truck Drivers | +6 Million | Continued exponential scale of global e-commerce |
+| 7 | Technical Sales Representatives | +5 Million | Complexity of selling enterprise cloud & AI solutions |
+| 8 | Renewable Energy Technicians | +5 Million | Worldwide capital allocation toward decarbonization |
+| 9 | Vocational & Engineering Educators | +4 Million | Urgent corporate and institutional reskilling programs |
+| 10 | Security Guards & Physical Assets Personnel | +3 Million | Expanded physical security across critical facilities |
+
+**Total Top 10 Absolute Growth:** Over 66 million new net employment opportunities will be created across these 10 categories alone.
+
+---
+
+## 5. Roles with the Largest Net Absolute Contraction (Volume)
+
+This metric exposes where the most severe structural redundancies, layoffs, and workforce transitions will occur. More than 66% of absolute net job displacement is heavily concentrated in just three roles.
+
+| Rank | Job Role | Net Job Contraction | Recommended Transition Pathway |
+| :---: | :--- | :---: | :--- |
+| 1 | Cashiers & Retail Store Clerks | -11 Million | Transition to technical sales or smart inventory operations |
+| 2 | Traditional Warehouse Material-Handlers | -5 Million | Upskill to autonomous warehouse fleet supervisors |
+| 3 | Administrative Assistants & Typists | -5 Million | Transition to AI orchestrators & technical project coordinators |
+| 4 | Data Entry Clerks & Archivists | -3 Million | Reskilling into database auditing & data curation |
+| 5 | Postal Clerks & Traditional Couriers | -2.5 Million | Reabsorption into specialized last-mile delivery networks |
+| 6 | Entry-Level Bookkeepers & Payroll Clerks | -2 Million | Advancement to business intelligence & financial analytics |
+| 7 | Telemarketers & Outbound Call Agents | -1.5 Million | Human-in-the-loop supervisors for AI interaction models |
+| 8 | Assembly Line & Manual Fabricators | -1 Million | Transition to maintenance technicians for smart robotics |
+
+---
