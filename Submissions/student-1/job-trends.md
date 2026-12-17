@@ -105,3 +105,34 @@ This metric exposes where the most severe structural redundancies, layoffs, and 
 | 8 | Assembly Line & Manual Fabricators | -1 Million | Transition to maintenance technicians for smart robotics |
 
 ---
+
+## 6. Impact of Macro Technology Trends
+
+The WEF 2027 report empirically quantifies the direct labor market creation and displacement footprint across primary technological macrotrends:
+
+| Macrotrend | Jobs Created | Jobs Displaced | Net Impact | Strategic Implication |
+| :--- | :---: | :---: | :---: | :--- |
+| **Generative & Agentic AI** | 19 Million | 18 Million | **+1 Million** | High internal volatility; severe task substitution paired with rapid net-positive role reinvention |
+| **Cloud Computing & Digital Transformation** | 38 Million | 22 Million | **+16 Million** | The most consistent long-term net engine of software-driven demand |
+| **Advanced Robotics & Industrial Automation** | 11 Million | 9 Million | **+2 Million** | Stabilization from prior net displacement toward capital maintenance & operations roles |
+| **Green Transition & Low-Carbon Tech** | 25 Million | 12 Million | **+13 Million** | Robust, resilient multi-decade driver for physical and software engineering |
+
+---
+
+## 7. Comparative Analysis: Relative Velocity vs. Absolute Scale
+
+A structural bifurcation exists across labor markets:
+- **High-Velocity Relative Roles (High %):** Driven by specialized higher education, concentrated in tech frontiers, possessing smaller absolute talent pools but capturing disproportionate economic value (e.g., AI/ML, Cloud Architecture, DevSecOps).
+- **High-Volume Absolute Roles (High Headcount):** Broad population-scale occupations sustaining baseline social and economic infrastructure (e.g., Civil Construction, Healthcare, Agriculture).
+- **The Cross-Sectional Outlier:** **Nursing & Healthcare Professionals** represents the sole occupation occupying top tiers in both highest percentage velocity (+33%) and massive absolute volume (+8 million jobs).
+
+---
+
+## 8. Regional & Industrial Disparities
+
+The velocity and friction of workplace evolution vary widely across economic regions and industrial sectors:
+- **Regional AI Adoption Frontiers:** North America leads with 78% of enterprises naming AI as an aggressive net hiring driver, followed by Europe (65%) and the MENA region (45%).
+- **High-Disruption Sectors:** Telecommunications, Media, Financial Services, and Information Technology report the highest rates of organizational restructuring and task redistribution.
+- **Low-Vulnerability Sectors:** Personal Care, Direct Healthcare, and Primary Agriculture report the lowest operational susceptibility to total digital automation.
+
+---
