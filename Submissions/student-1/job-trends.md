@@ -45,3 +45,25 @@ Percentage growth measures velocity, tech frontier emergence, and directional de
 - The surge in Security Management Specialists (+44%) highlights an immediate industrial imperative to secure vulnerable automated infrastructures and rapid cloud migrations.
 
 ---
+
+## 3. Fastest-Declining Roles by Percentage Contraction
+
+The occupations undergoing the steepest percentage contraction are concentrated in clerical, secretarial, and routine data-processing capacities that are readily automated by modern Large Language Models (LLMs), robotic process automation, and enterprise workflow engines.
+
+| Rank | Job Role | Projected Contraction (%) | Primary Driver of Decline |
+| :---: | :--- | :---: | :--- |
+| 1 | Postal Service Clerks | -30% | Full digitalization of communications |
+| 2 | Data Entry Clerks | -26% | Automated OCR, LLM pipelines & data scrapers |
+| 3 | Basic / Traditional Web Developers | -22% | AI-assisted code generators & No-Code platforms |
+| 4 | Administrative & Executive Secretaries | -20% | Autonomous AI Agents (Agentic workflows) |
+| 5 | Junior Software Testers | -16% | AI-driven test automation & autonomous QA |
+| 6 | Telemarketers & Inbound Support Reps | -14% | Conversational AI agents & generative speech systems |
+| 7 | Filing & Document Records Clerks | -13% | Cloud-native enterprise document management systems |
+| 8 | Bookkeepers & Entry-level Accountants | -12% | Automated ledger & FinTech software pipelines |
+| 9 | Bank Tellers & Counter Clerks | -11% | Digital-only banking & autonomous retail FinTech |
+| 10 | Traditional Drafting Clerks | -10% | Generative CAD & intelligent parametric design |
+
+### Critical Takeaway for Computer Engineers:
+The targeted contraction of **Basic Web Developers (-22%)** and **Junior Software Testers (-16%)** serves as a vital structural signal: low-complexity, repetitive coding and routine test execution are rapidly commoditizing under generative intelligence tools.
+
+---
